@@ -1,5 +1,2 @@
-aa = int(input())
-sum = 0
-for i in range(aa+1):
-    sum +=i
-print(sum)
+for i in range(2,11,2):
+    print(i)
