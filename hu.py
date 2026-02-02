@@ -1,2 +1,6 @@
-aa = int(input())
-print(f"rezultat: {aa*10}")
+aa = input()
+if aa == "":
+    print("pusto")
+else:
+    print("ne pusto")
+    
