@@ -1,4 +1,3 @@
-aa = int(input())
-bb = int(input())
-bro = (aa + bb) / 2
-print(bro)
+login = input("Введите логин: ")
+if login != "admin":
+    print("Доступ запрещен")
