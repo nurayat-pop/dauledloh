@@ -1,2 +1,5 @@
-for i in range(1, 11):
-    print(2 * i, end=" ")
+skidka = float(input())
+if skidka > 1000:
+    print(skidka * 0.9)
+else:
+    print(skidka)
