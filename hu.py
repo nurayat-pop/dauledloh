@@ -1,3 +1,5 @@
-name = input("Введите имя: ")
-profession = input("Введите профессию: ")
-print(f"{name} — это отличный {profession}!")
+dlinnoe = input()
+if len(dlinnoe) > 5:
+    print("dlinnoe")
+else:
+    print("korotkoe")
