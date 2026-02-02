@@ -1,4 +1,5 @@
-sum = int(input())
-summa = int(input())
-cho = sum + summa
-print(f"summa {sum} i {summa} ravno {cho}")
+AND = int(input())
+if AND >= 10 and AND <= 20:
+    print("V diapozone")
+else:
+    print("Ne v diapozone")
