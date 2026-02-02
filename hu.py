@@ -1,5 +1,6 @@
-chislo = input()
-N = int(input())
-for i in range(N):
-    print(chislo, end=' ')
-print()
+odin = int(input())
+dva = int(input())
+if odin > dva:
+    print(odin)
+else:
+    print(dva)
