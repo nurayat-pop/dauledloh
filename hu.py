@@ -1,5 +1,5 @@
-osibka = input()
-if osibka == "python123":
-    print("Correct")
-else:
-    print("Incorrect")
+FOR = 1
+while FOR <= 10:
+    print(FOR, end=' ')
+    FOR += 1
+print()
