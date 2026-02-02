@@ -1,4 +1,4 @@
 aa = int(input())
-while aa >= 0:
-    print(aa, end= '')
-    aa -= 1
+bb = int(input())
+bro = (aa + bb) / 2
+print(bro)
