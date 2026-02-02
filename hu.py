@@ -1,5 +1,3 @@
-nedelya =input()
-if nedelya == "subbota" or nedelya == "voskresen'ye":
-    print("vihodnoy")
-else:
-    print("rabota")
+ostatok = int(input())
+if ostatok // 3:
+    print("da")
