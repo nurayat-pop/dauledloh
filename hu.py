@@ -1,2 +1,5 @@
-nu = int(input())
-print(f"kvadrat chisla {nu} ravno {nu**2}")
+age = int(input())
+if age >= 18:
+    print("Adult")
+else:
+    print("Malenkiy")
