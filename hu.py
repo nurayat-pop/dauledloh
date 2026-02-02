@@ -1,5 +1,5 @@
-age = int(input())
-if age >= 18:
-    print("Adult")
-else:
-    print("Malenkiy")
+chislo = input()
+N = int(input())
+for i in range(N):
+    print(chislo, end=' ')
+print()
