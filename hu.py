@@ -1,7 +1,5 @@
-minus = int(input())
-if minus > 0:
-    print("plus")
-elif minus < 0:
-    print("minus")
+osibka = input()
+if osibka == "python123":
+    print("Correct")
 else:
-    print("nol'")
+    print("Incorrect")
