@@ -1,5 +1,4 @@
-aa = input()
-if "a" in aa:
-    print("Naiden")
-else:
-    print("Ne naiden")
+while True:
+ aa = input()
+ if aa == "stop":
+  break
