@@ -1,2 +1,5 @@
-for i in range(2,11,2):
-    print(i)
+aa = input()
+if "a" in aa:
+    print("Naiden")
+else:
+    print("Ne naiden")
