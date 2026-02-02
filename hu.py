@@ -1,5 +1,4 @@
-FOR = 1
-while FOR <= 10:
-    print(FOR, end=' ')
-    FOR += 1
-print()
+sum = int(input())
+summa = int(input())
+cho = sum + summa
+print(f"summa {sum} i {summa} ravno {cho}")
