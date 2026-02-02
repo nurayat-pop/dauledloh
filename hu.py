@@ -1,5 +1,7 @@
-skidka = float(input())
-if skidka > 1000:
-    print(skidka * 0.9)
-else:
-    print(skidka)
+aa = int(input())
+if aa == 5:
+    print("jaksy")
+elif aa == 4:
+    print("normalno")
+else:   
+    print("ploxo")
